@@ -1,0 +1,5 @@
+/* 系統權限（TCC）彈窗中的 usage description 文案（繁體中文）。 */
+
+"NSAppleEventsUsageDescription"   = "需要透過 Apple Events 開啟應用程式並調整視窗位置。";
+"NSAccessibilityUsageDescription" = "需要輔助使用權限來模擬滑鼠與鍵盤操作。";
+"NSScreenCaptureUsageDescription" = "需要螢幕錄製權限來截圖並辨識介面內容。";

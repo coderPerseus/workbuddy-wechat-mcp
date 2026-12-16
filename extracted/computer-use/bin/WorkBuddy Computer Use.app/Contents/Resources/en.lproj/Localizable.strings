@@ -1,0 +1,19 @@
+/* 权限引导面板 UI 文案（英文）。由 build-all.sh / package-universal.sh / make_app.sh
+   拷贝进 .app 的 Contents/Resources/en.lproj/，Bundle.main 按系统语言自动匹配。 */
+
+"permission.main.title"              = "Enable “%@” to control your Mac";
+"permission.main.subtitle"           = "GUI tasks need the following permissions to operate apps on your Mac.";
+
+"permission.accessibility.title"     = "Accessibility";
+"permission.accessibility.subtitle"  = "Access app interfaces (simulate mouse / keyboard)";
+
+"permission.screenrecording.title"    = "Screen Recording";
+"permission.screenrecording.subtitle" = "Take screenshots to locate clicks";
+
+"permission.state.done"              = "Done";
+"permission.action.allow"            = "Allow";
+
+"permission.drag.hint"               = "Drag";
+"permission.drag.title"              = "Drag **%@** to the list above to allow **%@**.";
+"permission.app.fallbackname"        = "This App";
+"permission.fallback.name"           = "Permission";

@@ -1,0 +1,5 @@
+/* 系统权限（TCC）弹窗中的 usage description 文案（简体中文）。与 Info-CLI.plist 主值一致。 */
+
+"NSAppleEventsUsageDescription"   = "需要通过 Apple Events 打开应用并调整窗口位置。";
+"NSAccessibilityUsageDescription" = "需要辅助功能权限来模拟鼠标与键盘操作。";
+"NSScreenCaptureUsageDescription" = "需要屏幕录制权限来截图并识别界面内容。";

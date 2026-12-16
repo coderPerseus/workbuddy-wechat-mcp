@@ -1,0 +1,18 @@
+/* 權限引導面板 UI 文案（繁體中文）。術語對齊 macOS 繁中系統用語（輔助使用／螢幕錄製）。 */
+
+"permission.main.title"              = "開啟「%@」電腦操作";
+"permission.main.subtitle"           = "執行 GUI 任務時，需要以下權限來操作你 Mac 上的應用程式。";
+
+"permission.accessibility.title"     = "輔助使用";
+"permission.accessibility.subtitle"  = "允許存取應用程式介面（模擬滑鼠 / 鍵盤）";
+
+"permission.screenrecording.title"    = "螢幕錄製";
+"permission.screenrecording.subtitle" = "透過截圖判斷點擊位置";
+
+"permission.state.done"              = "已完成";
+"permission.action.allow"            = "允許";
+
+"permission.drag.hint"               = "拖曳";
+"permission.drag.title"              = "將 **%@** 拖曳至上方列表以允許 **%@**。";
+"permission.app.fallbackname"        = "本 App";
+"permission.fallback.name"           = "權限";

@@ -1,0 +1,18 @@
+/* 权限引导面板 UI 文案（简体中文）。与 L10n.swift 里的代码内兜底值保持一致。 */
+
+"permission.main.title"              = "开启「%@」电脑操作";
+"permission.main.subtitle"           = "执行 GUI 任务时，需要以下权限来操作你 Mac 上的应用。";
+
+"permission.accessibility.title"     = "辅助功能";
+"permission.accessibility.subtitle"  = "允许访问应用界面（模拟鼠标 / 键盘）";
+
+"permission.screenrecording.title"    = "屏幕录制";
+"permission.screenrecording.subtitle" = "通过截图判断点击位置";
+
+"permission.state.done"              = "已完成";
+"permission.action.allow"            = "允许";
+
+"permission.drag.hint"               = "拖拽";
+"permission.drag.title"              = "将 **%@** 拖到上方列表中以允许 **%@**。";
+"permission.app.fallbackname"        = "本 App";
+"permission.fallback.name"           = "权限";

@@ -1,0 +1,6 @@
+/* 系统权限（TCC）弹窗中的 usage description 文案（英文）。
+   Bundle 按 Info.plist 的 key 自动匹配，覆盖主 Info.plist 的未本地化默认值。 */
+
+"NSAppleEventsUsageDescription"   = "Needed to open apps and adjust window positions via Apple Events.";
+"NSAccessibilityUsageDescription" = "Accessibility permission is needed to simulate mouse and keyboard input.";
+"NSScreenCaptureUsageDescription" = "Screen recording permission is needed to capture and understand the screen.";

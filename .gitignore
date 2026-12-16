@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+wechat-mcp/mcp.wechat.json
+wechat-mcp/mcp.all.json
+*.log
